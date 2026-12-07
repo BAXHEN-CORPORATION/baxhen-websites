@@ -16,6 +16,7 @@ const PLATFORM_PATHS = [
   '/assets',
   '/cut-engine',
   '/udemy-caption-kit',
+  '/a-melhor-forma-de-crescer-na-vida',
 ]
 
 /**

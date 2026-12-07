@@ -1,0 +1,65 @@
+{
+  "productId": "PROD-20261207-909de802",
+  "edition": "pt-BR-r002",
+  "publicUrl": "https://www.baxhen.com/a-melhor-forma-de-crescer-na-vida",
+  "backendUrl": "https://websites.baxhen.com/a-melhor-forma-de-crescer-na-vida/index.html",
+  "deployment": "Existing backend: commit and push main; public-domain root and child paths are forwarded by baxhen repository.",
+  "offer": {
+    "access": "free",
+    "price": 0,
+    "currency": "EUR",
+    "registrationRequired": false,
+    "support": {
+      "optional": true,
+      "amount": 3,
+      "currency": "EUR",
+      "billing": "one_time",
+      "tax": "additional_applicable_tax",
+      "portugalCheckoutPreview": {
+        "base": 3,
+        "tax": 0.69,
+        "total": 3.69,
+        "paymentCompleted": false
+      }
+    }
+  },
+  "delivery": {
+    "sourceProduct": "AI Challenge/04-products/prod-20261207-909de802-a-melhor-forma-de-crescer-na-vida",
+    "sourceRelease": "r002",
+    "publicFiles": "public/a-melhor-forma-de-crescer-na-vida/arquivos",
+    "manifest": "public/a-melhor-forma-de-crescer-na-vida/arquivos/manifest.json",
+    "fulfillment": "Direct public ZIP and PDF downloads on Baxhen, available independently of support payment.",
+    "whopContentAppUsed": false
+  },
+  "whop": {
+    "businessId": "biz_fdD6m88GMT7WQD",
+    "productId": "prod_PsoR6dUuAb0u1",
+    "productUrl": "https://whop.com/baxhen-project/a-melhor-forma-de-crescer-na-vida/",
+    "freePlanId": "plan_0hKfSoVVgm7SM",
+    "supportPlanId": "plan_AR2Aw0gyze0NB",
+    "supportCheckoutUrl": "https://whop.com/checkout/plan_AR2Aw0gyze0NB",
+    "afterSupport": "https://www.baxhen.com/a-melhor-forma-de-crescer-na-vida#baixar",
+    "priceAndBillingUiReadback": true,
+    "independentPaymentVerified": false
+  },
+  "routes": {
+    "page": "/a-melhor-forma-de-crescer-na-vida/index.html",
+    "support": "GET /a-melhor-forma-de-crescer-na-vida/apoio",
+    "files": "/a-melhor-forma-de-crescer-na-vida/arquivos/",
+    "checkoutTarget": "Fixed server-side Whop plan; request query parameters cannot choose another destination."
+  },
+  "validation": {
+    "typecheck": "passed",
+    "httpLocalPageFilesAndSupport": "passed",
+    "mobileViewport": [
+      390,
+      844
+    ],
+    "mobileHorizontalOverflow": false,
+    "faqInteraction": "passed",
+    "productionBuild": "passed after adding the required root layout for the existing site-not-found route",
+    "publicReadback": "pending",
+    "scopedLint": "Passed using native flat Next core-web-vitals and TypeScript configs. Existing repository FlatCompat config throws a circular React config error; global lint configuration left unchanged."
+  },
+  "buildRepair": "Added a root layout only to the pre-existing /site-not-found route, which sits outside the existing root-layout groups and blocked a full production build."
+}

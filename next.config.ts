@@ -51,6 +51,10 @@ const nextConfig: NextConfig = {
   redirects,
   async rewrites() {
     return [
+      {
+        source: '/a-melhor-forma-de-crescer-na-vida',
+        destination: '/a-melhor-forma-de-crescer-na-vida/index.html',
+      },
       { source: '/udemy-caption-kit', destination: '/udemy-caption-kit/index.html' },
       { source: '/udemy-caption-kit/en', destination: '/udemy-caption-kit/index.html' },
       {
@@ -61,6 +65,14 @@ const nextConfig: NextConfig = {
   },
   async headers() {
     return [
+      {
+        source: '/a-melhor-forma-de-crescer-na-vida/:path*',
+        headers: [
+          { key: 'X-Content-Type-Options', value: 'nosniff' },
+          { key: 'Referrer-Policy', value: 'strict-origin-when-cross-origin' },
+          { key: 'X-Frame-Options', value: 'DENY' },
+        ],
+      },
       {
         source: '/udemy-caption-kit/:path*',
         headers: [

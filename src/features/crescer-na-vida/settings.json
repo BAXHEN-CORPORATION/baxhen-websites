@@ -1,0 +1,20 @@
+{
+  "productId": "PROD-20261207-909de802",
+  "edition": "pt-BR-r002",
+  "title": "A melhor forma de crescer na vida",
+  "price": 0,
+  "currency": "EUR",
+  "support": {
+    "amount": 3,
+    "billing": "one_time",
+    "optional": true,
+    "checkoutUrl": "https://whop.com/checkout/plan_AR2Aw0gyze0NB",
+    "verified": true,
+    "whopProductId": "prod_PsoR6dUuAb0u1",
+    "whopVariantId": "plan_AR2Aw0gyze0NB",
+    "tax": "additional_applicable_tax",
+    "portugalPreviewTotal": 3.69,
+    "redirectAfterCheckout": "https://www.baxhen.com/a-melhor-forma-de-crescer-na-vida#baixar"
+  },
+  "freeWhopVariantId": "plan_0hKfSoVVgm7SM"
+}
