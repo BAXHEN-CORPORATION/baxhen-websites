@@ -20,20 +20,23 @@
     "experience_id": "exp_XEC3E6H6wdfIWI",
     "content_url": "https://whop.com/baxhen-project/exp_XEC3E6H6wdfIWI/app/",
     "editor_url": "https://whop.com/baxhen-project/exp_XEC3E6H6wdfIWI/admin/",
-    "files_uploaded": false,
-    "content_published": false,
-    "product_visible_on_store": false,
+    "files_uploaded": true,
+    "content_published": true,
+    "product_visible_on_store": true,
     "visibility": "Product gated; only The Best Way to Grow in Life selected",
     "affiliate_rate_enabled": false
   },
   "full_file_hosting": "Whop only. No PDFs or ZIP bundles in public/.",
-  "readiness": "delivery.ready=false until native PDF upload and publication readback. Both page actions are 503 no-store while pending.",
+  "readiness": "delivery.ready=true after customer-view readback, both native PDF downloads matched the approved release hashes, and product-gated English access was checked. Both actions now redirect to their fixed Whop plans.",
   "validation": {
     "production_build": "passed",
     "scoped_lint": "passed",
     "local_http": "page and all preview images passed; guard returned 503 no-store; source Portuguese page still works",
     "responsive": "1280x900 desktop and390x844 mobile inspected; no horizontal overflow; all three images loaded; FAQ interaction passed",
-    "enabled_route_mapping": "Passed locally with a temporary readiness override: 303 no-store to matching English free/support plans, ignores arbitrary url query. Override restored to false before staging."
+    "enabled_route_mapping": "Passed locally with a temporary readiness override: 303 no-store to matching English free/support plans, ignores arbitrary url query. Override restored to false before staging.",
+    "whop_files": "Both published PDFs downloaded through owner product preview and SHA256 hashes match the approved local release exactly.",
+    "independent_buyer": "Not performed; no support payment or independent buyer checkout was made.",
+    "public_enabled_actions": "Deployment pending live readback."
   },
   "deployment": "Existing backend/main auto-deploy; public-domain root goes to explicit index.html and child paths forward through baxhen repository."
 }

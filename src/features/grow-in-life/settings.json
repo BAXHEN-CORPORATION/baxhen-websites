@@ -24,6 +24,6 @@
     "provider": "whop",
     "experienceId": "exp_XEC3E6H6wdfIWI",
     "registrationRequired": true,
-    "ready": false
+    "ready": true
   }
 }
