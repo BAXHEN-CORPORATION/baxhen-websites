@@ -28,6 +28,6 @@
     "provider": "whop",
     "experienceId": "exp_ukvDzuQ14DyPi9",
     "registrationRequired": true,
-    "ready": false
+    "ready": true
   }
 }

@@ -29,8 +29,13 @@
     "fulfillment": "Both free and optional EUR3 paths require Whop checkout; files are delivered in the same Whop Content experience.",
     "whopContentAppUsed": true,
     "whopExperienceId": "exp_ukvDzuQ14DyPi9",
-    "filesUploaded": false,
-    "publicationStatus": "awaiting_native_attachment_upload"
+    "filesUploaded": true,
+    "publicationStatus": "published_customer_view_verified",
+    "visibility": "Product gated; only this product selected",
+    "includedFiles": [
+      "a-melhor-forma-de-crescer-na-vida.pdf",
+      "registro-da-experiencia-preenchivel.pdf"
+    ]
   },
   "whop": {
     "businessId": "biz_fdD6m88GMT7WQD",
@@ -51,7 +56,7 @@
     "files": "GET /a-melhor-forma-de-crescer-na-vida/arquivos/* returns 410; no full PDFs/ZIP are published here.",
     "checkoutTarget": "Fixed server-side Whop plan; request query parameters cannot choose another destination.",
     "access": "GET /a-melhor-forma-de-crescer-na-vida/acesso",
-    "publicationGuard": "Both checkout actions return a no-store 503 preparation page until native Whop files are published and delivery.ready is enabled. No support payment is initiated from this page while delivery is pending."
+    "publicationGuard": "delivery.ready=true after owner uploaded/published both PDFs and customer-view plus product-gated visibility were read back. Setting it false disables both checkout actions."
   },
   "validation": {
     "typecheck": "passed for new checkout and retired-file routes",
@@ -63,9 +68,11 @@
     "mobileHorizontalOverflow": false,
     "faqInteraction": "passed",
     "productionBuild": "passed with free checkout, support guard and retired-file routes",
-    "publicReadback": "pending",
+    "publicReadback": "pending enabled-action deployment",
     "scopedLint": "passed using native flat Next configs; existing global lint config unchanged",
-    "pendingStateGuard": "passed: 503 no-store on both actions while native attachments pending"
+    "pendingStateGuard": "passed: 503 no-store on both actions while native attachments pending",
+    "whopContent": "Published title, introduction and two named PDF attachments observed in customer view and product preview. Product-gated visibility checked with only this product selected.",
+    "downloadLimit": "Automated download events could not be captured reliably for the embedded Whop app; no independent buyer transaction or end-to-end file download is claimed."
   },
   "buildRepair": "Added a root layout only to the pre-existing /site-not-found route, which sits outside the existing root-layout groups and blocked a full production build.",
   "supportCopy": "Se este material te ajudou e você quer que ele chegue a mais pessoas, considere fazer uma contribuição voluntária de €3 para apoiar o projeto."
