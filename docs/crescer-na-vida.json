@@ -68,11 +68,13 @@
     "mobileHorizontalOverflow": false,
     "faqInteraction": "passed",
     "productionBuild": "passed with free checkout, support guard and retired-file routes",
-    "publicReadback": "pending enabled-action deployment",
+    "publicReadback": "passed 2026-12-07: live primary CTA opens free plan_0hKfSoVVgm7SM; support CTA opens one-time plan_AR2Aw0gyze0NB with Portugal total EUR3.69; both former direct PDF URLs display retirement message.",
     "scopedLint": "passed using native flat Next configs; existing global lint config unchanged",
     "pendingStateGuard": "passed: 503 no-store on both actions while native attachments pending",
     "whopContent": "Published title, introduction and two named PDF attachments observed in customer view and product preview. Product-gated visibility checked with only this product selected.",
-    "downloadLimit": "Automated download events could not be captured reliably for the embedded Whop app; no independent buyer transaction or end-to-end file download is claimed."
+    "downloadLimit": "Automated download events could not be captured reliably for the embedded Whop app; no independent buyer transaction or end-to-end file download is claimed.",
+    "enabledLocalRoutes": "passed: 303 no-store to fixed Whop plans even with arbitrary target query; former PDFs, ZIP and manifest return 410 no-store; no full files in public product tree.",
+    "retiredZipPublicReadback": "Browser client blocks navigating ZIP URLs; 410 verified locally with deployed route code, not claimed as live ZIP HTTP observation."
   },
   "buildRepair": "Added a root layout only to the pre-existing /site-not-found route, which sits outside the existing root-layout groups and blocked a full production build.",
   "supportCopy": "Se este material te ajudou e você quer que ele chegue a mais pessoas, considere fazer uma contribuição voluntária de €3 para apoiar o projeto."
