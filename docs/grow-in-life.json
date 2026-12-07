@@ -31,12 +31,12 @@
   "validation": {
     "production_build": "passed",
     "scoped_lint": "passed",
-    "local_http": "page and all preview images passed; guard returned 503 no-store; source Portuguese page still works",
+    "local_http": "page and previews passed; readiness=true routes return 303 no-store; source Portuguese free/support routes preserve their original plans; no full PDFs/ZIP in public tree",
     "responsive": "1280x900 desktop and390x844 mobile inspected; no horizontal overflow; all three images loaded; FAQ interaction passed",
-    "enabled_route_mapping": "Passed locally with a temporary readiness override: 303 no-store to matching English free/support plans, ignores arbitrary url query. Override restored to false before staging.",
+    "enabled_route_mapping": "Passed with committed readiness=true: 303 no-store to matching English free/support plans, ignores arbitrary url query.",
     "whop_files": "Both published PDFs downloaded through owner product preview and SHA256 hashes match the approved local release exactly.",
     "independent_buyer": "Not performed; no support payment or independent buyer checkout was made.",
-    "public_enabled_actions": "Deployment pending live readback."
+    "public_enabled_actions": "Verified 2026-12-07 by clicking actual public page buttons: free plan_N4EivWYWsjlMH displays Free; support plan_LVZa1D6lCDOyg displays one-time EUR3 plus tax (Portugal preview EUR3.69 total). English title/subtitle correct. No Join or payment submitted."
   },
   "deployment": "Existing backend/main auto-deploy; public-domain root goes to explicit index.html and child paths forward through baxhen repository."
 }
