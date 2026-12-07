@@ -1,0 +1,39 @@
+{
+  "product_id": "PROD-20261207-1eb66c54",
+  "source_product_id": "PROD-20261207-909de802",
+  "edition": "en-r001",
+  "public_url": "https://www.baxhen.com/the-best-way-to-grow-in-life",
+  "backend_url": "https://websites.baxhen.com/the-best-way-to-grow-in-life/index.html",
+  "offer": {
+    "access": "free Whop checkout",
+    "optional_support": "EUR3 one-time plus applicable tax; same files",
+    "registration_required": true
+  },
+  "whop": {
+    "business_id": "biz_fdD6m88GMT7WQD",
+    "product_id": "prod_rq4sz6E2FYqH6",
+    "product_url": "https://whop.com/baxhen-project/the-best-way-to-grow-in-life/",
+    "free_plan_id": "plan_N4EivWYWsjlMH",
+    "free_checkout": "https://whop.com/checkout/plan_N4EivWYWsjlMH",
+    "support_plan_id": "plan_LVZa1D6lCDOyg",
+    "support_checkout": "https://whop.com/checkout/plan_LVZa1D6lCDOyg",
+    "experience_id": "exp_XEC3E6H6wdfIWI",
+    "content_url": "https://whop.com/baxhen-project/exp_XEC3E6H6wdfIWI/app/",
+    "editor_url": "https://whop.com/baxhen-project/exp_XEC3E6H6wdfIWI/admin/",
+    "files_uploaded": false,
+    "content_published": false,
+    "product_visible_on_store": false,
+    "visibility": "Product gated; only The Best Way to Grow in Life selected",
+    "affiliate_rate_enabled": false
+  },
+  "full_file_hosting": "Whop only. No PDFs or ZIP bundles in public/.",
+  "readiness": "delivery.ready=false until native PDF upload and publication readback. Both page actions are 503 no-store while pending.",
+  "validation": {
+    "production_build": "passed",
+    "scoped_lint": "passed",
+    "local_http": "page and all preview images passed; guard returned 503 no-store; source Portuguese page still works",
+    "responsive": "1280x900 desktop and390x844 mobile inspected; no horizontal overflow; all three images loaded; FAQ interaction passed",
+    "enabled_route_mapping": "Passed locally with a temporary readiness override: 303 no-store to matching English free/support plans, ignores arbitrary url query. Override restored to false before staging."
+  },
+  "deployment": "Existing backend/main auto-deploy; public-domain root goes to explicit index.html and child paths forward through baxhen repository."
+}

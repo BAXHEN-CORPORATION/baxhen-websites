@@ -1,0 +1,29 @@
+{
+  "productId": "PROD-20261207-1eb66c54",
+  "sourceProductId": "PROD-20261207-909de802",
+  "edition": "en-r001",
+  "title": "The Best Way to Grow in Life",
+  "currency": "EUR",
+  "whopProductId": "prod_rq4sz6E2FYqH6",
+  "access": {
+    "amount": 0,
+    "whopPlanId": "plan_N4EivWYWsjlMH",
+    "checkoutUrl": "https://whop.com/checkout/plan_N4EivWYWsjlMH",
+    "verified": true
+  },
+  "support": {
+    "amount": 3,
+    "optional": true,
+    "billing": "one_time",
+    "tax": "additional_applicable_tax",
+    "whopPlanId": "plan_LVZa1D6lCDOyg",
+    "checkoutUrl": "https://whop.com/checkout/plan_LVZa1D6lCDOyg",
+    "verified": true
+  },
+  "delivery": {
+    "provider": "whop",
+    "experienceId": "exp_XEC3E6H6wdfIWI",
+    "registrationRequired": true,
+    "ready": false
+  }
+}

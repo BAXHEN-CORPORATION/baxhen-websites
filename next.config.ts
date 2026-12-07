@@ -52,6 +52,10 @@ const nextConfig: NextConfig = {
   async rewrites() {
     return [
       {
+        source: '/the-best-way-to-grow-in-life',
+        destination: '/the-best-way-to-grow-in-life/index.html',
+      },
+      {
         source: '/a-melhor-forma-de-crescer-na-vida',
         destination: '/a-melhor-forma-de-crescer-na-vida/index.html',
       },
@@ -65,6 +69,14 @@ const nextConfig: NextConfig = {
   },
   async headers() {
     return [
+      {
+        source: '/the-best-way-to-grow-in-life/:path*',
+        headers: [
+          { key: 'X-Content-Type-Options', value: 'nosniff' },
+          { key: 'Referrer-Policy', value: 'strict-origin-when-cross-origin' },
+          { key: 'X-Frame-Options', value: 'DENY' },
+        ],
+      },
       {
         source: '/a-melhor-forma-de-crescer-na-vida/:path*',
         headers: [
