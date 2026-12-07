@@ -8,7 +8,7 @@
     "access": "free",
     "price": 0,
     "currency": "EUR",
-    "registrationRequired": false,
+    "registrationRequired": true,
     "support": {
       "optional": true,
       "amount": 3,
@@ -26,10 +26,11 @@
   "delivery": {
     "sourceProduct": "AI Challenge/04-products/prod-20261207-909de802-a-melhor-forma-de-crescer-na-vida",
     "sourceRelease": "r002",
-    "publicFiles": "public/a-melhor-forma-de-crescer-na-vida/arquivos",
-    "manifest": "public/a-melhor-forma-de-crescer-na-vida/arquivos/manifest.json",
-    "fulfillment": "Direct public ZIP and PDF downloads on Baxhen, available independently of support payment.",
-    "whopContentAppUsed": false
+    "fulfillment": "Both free and optional EUR3 paths require Whop checkout; files are delivered in the same Whop Content experience.",
+    "whopContentAppUsed": true,
+    "whopExperienceId": "exp_ukvDzuQ14DyPi9",
+    "filesUploaded": false,
+    "publicationStatus": "awaiting_native_attachment_upload"
   },
   "whop": {
     "businessId": "biz_fdD6m88GMT7WQD",
@@ -38,28 +39,34 @@
     "freePlanId": "plan_0hKfSoVVgm7SM",
     "supportPlanId": "plan_AR2Aw0gyze0NB",
     "supportCheckoutUrl": "https://whop.com/checkout/plan_AR2Aw0gyze0NB",
-    "afterSupport": "https://www.baxhen.com/a-melhor-forma-de-crescer-na-vida#baixar",
+    "afterSupport": "https://whop.com/baxhen-project/exp_ukvDzuQ14DyPi9/app/",
     "priceAndBillingUiReadback": true,
-    "independentPaymentVerified": false
+    "independentPaymentVerified": false,
+    "freeCheckoutUrl": "https://whop.com/checkout/plan_0hKfSoVVgm7SM",
+    "afterFree": "https://whop.com/baxhen-project/exp_ukvDzuQ14DyPi9/app/"
   },
   "routes": {
     "page": "/a-melhor-forma-de-crescer-na-vida/index.html",
     "support": "GET /a-melhor-forma-de-crescer-na-vida/apoio",
-    "files": "/a-melhor-forma-de-crescer-na-vida/arquivos/",
-    "checkoutTarget": "Fixed server-side Whop plan; request query parameters cannot choose another destination."
+    "files": "GET /a-melhor-forma-de-crescer-na-vida/arquivos/* returns 410; no full PDFs/ZIP are published here.",
+    "checkoutTarget": "Fixed server-side Whop plan; request query parameters cannot choose another destination.",
+    "access": "GET /a-melhor-forma-de-crescer-na-vida/acesso",
+    "publicationGuard": "Both checkout actions return a no-store 503 preparation page until native Whop files are published and delivery.ready is enabled. No support payment is initiated from this page while delivery is pending."
   },
   "validation": {
-    "typecheck": "passed",
-    "httpLocalPageFilesAndSupport": "passed",
+    "typecheck": "passed for new checkout and retired-file routes",
+    "httpLocalPageFilesAndSupport": "passed for 303 plan mapping and retired 410 paths before readiness guard; pending-state guard checked separately",
     "mobileViewport": [
       390,
       844
     ],
     "mobileHorizontalOverflow": false,
     "faqInteraction": "passed",
-    "productionBuild": "passed after adding the required root layout for the existing site-not-found route",
+    "productionBuild": "passed with free checkout, support guard and retired-file routes",
     "publicReadback": "pending",
-    "scopedLint": "Passed using native flat Next core-web-vitals and TypeScript configs. Existing repository FlatCompat config throws a circular React config error; global lint configuration left unchanged."
+    "scopedLint": "passed using native flat Next configs; existing global lint config unchanged",
+    "pendingStateGuard": "passed: 503 no-store on both actions while native attachments pending"
   },
-  "buildRepair": "Added a root layout only to the pre-existing /site-not-found route, which sits outside the existing root-layout groups and blocked a full production build."
+  "buildRepair": "Added a root layout only to the pre-existing /site-not-found route, which sits outside the existing root-layout groups and blocked a full production build.",
+  "supportCopy": "Se este material te ajudou e você quer que ele chegue a mais pessoas, considere fazer uma contribuição voluntária de €3 para apoiar o projeto."
 }

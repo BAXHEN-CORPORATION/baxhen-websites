@@ -14,7 +14,20 @@
     "whopVariantId": "plan_AR2Aw0gyze0NB",
     "tax": "additional_applicable_tax",
     "portugalPreviewTotal": 3.69,
-    "redirectAfterCheckout": "https://www.baxhen.com/a-melhor-forma-de-crescer-na-vida#baixar"
+    "redirectAfterCheckout": "https://whop.com/baxhen-project/exp_ukvDzuQ14DyPi9/app/"
   },
-  "freeWhopVariantId": "plan_0hKfSoVVgm7SM"
+  "access": {
+    "amount": 0,
+    "checkoutUrl": "https://whop.com/checkout/plan_0hKfSoVVgm7SM",
+    "verified": true,
+    "whopProductId": "prod_PsoR6dUuAb0u1",
+    "whopVariantId": "plan_0hKfSoVVgm7SM",
+    "redirectAfterCheckout": "https://whop.com/baxhen-project/exp_ukvDzuQ14DyPi9/app/"
+  },
+  "delivery": {
+    "provider": "whop",
+    "experienceId": "exp_ukvDzuQ14DyPi9",
+    "registrationRequired": true,
+    "ready": false
+  }
 }

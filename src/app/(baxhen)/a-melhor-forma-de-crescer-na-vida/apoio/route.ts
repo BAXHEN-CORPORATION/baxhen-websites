@@ -1,6 +1,9 @@
 import settings from '@/features/crescer-na-vida/settings.json'
+import { deliveryPending } from '@/features/crescer-na-vida/delivery-pending'
 
 export function GET() {
+  if (!settings.delivery.ready) return deliveryPending()
+
   const support = settings.support
   if (
     !support.verified ||
