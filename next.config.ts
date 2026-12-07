@@ -51,6 +51,10 @@ const nextConfig: NextConfig = {
   redirects,
   async rewrites() {
     return [
+      ...['', 'e-leiloes-como-funciona', 'leiloes-imoveis', 'terrenos-rusticos', 'e-leiloes-registo', 'riscos-leiloes', 'negociacao-particular', 'custos-comprar-leilao', 'e-leiloes-ou-financas', 'leiloes-carros', 'guia-e-leiloes', 'consultoria-leiloes', 'sobre', 'contactos'].map((slug) => ({
+        source: `/leiloes-portugal${slug ? `/${slug}` : ''}`,
+        destination: `/leiloes-portugal${slug ? `/${slug}` : ''}/index.html`,
+      })),
       {
         source: '/the-best-way-to-grow-in-life',
         destination: '/the-best-way-to-grow-in-life/index.html',
@@ -69,6 +73,14 @@ const nextConfig: NextConfig = {
   },
   async headers() {
     return [
+      {
+        source: '/leiloes-portugal/:path*',
+        headers: [
+          { key: 'X-Content-Type-Options', value: 'nosniff' },
+          { key: 'Referrer-Policy', value: 'strict-origin-when-cross-origin' },
+          { key: 'X-Frame-Options', value: 'DENY' },
+        ],
+      },
       {
         source: '/the-best-way-to-grow-in-life/:path*',
         headers: [

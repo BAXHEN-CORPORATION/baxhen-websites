@@ -1,0 +1,399 @@
+{
+  "project": "Baxhen · Leilões em Portugal",
+  "language": "pt-PT",
+  "price_eur": 47,
+  "public_url": "https://www.baxhen.com/leiloes-portugal",
+  "source_csv_sha256": "7b2e9fd3b0dc1a3102ed132488be7bab7dd12f7d470ae0adc8cf9bcc5a39a3c5",
+  "keyword_rows": 790,
+  "volume_scope": "Portugal confirmed by owner; BRL is export ad currency, not product currency; rounded values, no sum of variants or traffic/rank forecast.",
+  "pages": [
+    {
+      "slug": "",
+      "title": "Leilões em Portugal: como começar e o que verificar",
+      "description": "Aprenda a pesquisar no e-leilões, analisar imóveis e terrenos e organizar riscos e custos. Guia independente da Baxhen, com exemplos e fontes oficiais.",
+      "related": [
+        "e-leiloes-como-funciona",
+        "leiloes-imoveis",
+        "terrenos-rusticos",
+        "leiloes-carros",
+        "e-leiloes-ou-financas",
+        "guia-e-leiloes"
+      ],
+      "sources": [
+        [
+          "Regras do e-leilões",
+          "https://diariodarepublica.pt/dr/detalhe/despacho/12624-2015-70935772"
+        ],
+        [
+          "Portal e-leilões",
+          "https://www.e-leiloes.pt/"
+        ],
+        [
+          "Vendas das Finanças",
+          "https://vendas.portaldasfinancas.gov.pt/"
+        ]
+      ],
+      "keywords": [
+        "leilão",
+        "e leiloes",
+        "leilao online"
+      ],
+      "kind": "hub",
+      "word_count": 283
+    },
+    {
+      "slug": "e-leiloes-como-funciona",
+      "title": "Como funciona o e-leilões: valores, licitações e etapas",
+      "description": "Entenda o valor base, a abertura, o mínimo e a licitação condicional no e-leilões. Saiba onde consultar anúncios e o que acontece depois de licitar.",
+      "related": [
+        "e-leiloes-registo",
+        "negociacao-particular",
+        "riscos-leiloes",
+        "custos-comprar-leilao"
+      ],
+      "sources": [
+        [
+          "Regras do sistema",
+          "https://diariodarepublica.pt/dr/detalhe/despacho/12624-2015-70935772"
+        ],
+        [
+          "Portal oficial",
+          "https://www.e-leiloes.pt/"
+        ]
+      ],
+      "keywords": [
+        "e leiloes",
+        "e leilões",
+        "e leiloes como funciona"
+      ],
+      "kind": "article",
+      "word_count": 753
+    },
+    {
+      "slug": "leiloes-imoveis",
+      "title": "Leilões de imóveis em Portugal: o que está à venda?",
+      "description": "Saiba onde procurar imóveis em leilão e como distinguir propriedade inteira, quota e outros direitos. Veja documentos, áreas e perguntas antes da proposta.",
+      "related": [
+        "terrenos-rusticos",
+        "riscos-leiloes",
+        "custos-comprar-leilao",
+        "guia-e-leiloes"
+      ],
+      "sources": [
+        [
+          "Regras do e-leilões",
+          "https://diariodarepublica.pt/dr/detalhe/despacho/12624-2015-70935772"
+        ],
+        [
+          "Registos online — IRN",
+          "https://irn.justica.gov.pt/online"
+        ]
+      ],
+      "keywords": [
+        "e leilões imóveis",
+        "imoveis em leilao",
+        "leiloes imoveis",
+        "leilão de apartamentos"
+      ],
+      "kind": "article",
+      "word_count": 816
+    },
+    {
+      "slug": "terrenos-rusticos",
+      "title": "Terrenos rústicos em leilão: localização, acesso e uso",
+      "description": "O que verificar num terreno em leilão: direito vendido, localização, limites, acesso, PDM e custos. Exemplos de dúvidas que mudam a decisão de compra.",
+      "related": [
+        "leiloes-imoveis",
+        "riscos-leiloes",
+        "custos-comprar-leilao",
+        "guia-e-leiloes"
+      ],
+      "sources": [
+        [
+          "Informação territorial — DGT",
+          "https://www.dgterritorio.gov.pt/atividades/ordenamento/snit"
+        ],
+        [
+          "Registos online — IRN",
+          "https://irn.justica.gov.pt/online"
+        ]
+      ],
+      "keywords": [
+        "leilao terreno",
+        "leilão de terrenos",
+        "terrenos rusticos leilao"
+      ],
+      "kind": "article",
+      "word_count": 740
+    },
+    {
+      "slug": "e-leiloes-registo",
+      "title": "Registo no e-leilões: conta, CMD e preparação",
+      "description": "Prepare o registo no e-leilões e perceba a diferença entre autenticação e assinatura com CMD. Consulte os meios oficiais e organize os documentos.",
+      "related": [
+        "e-leiloes-como-funciona",
+        "leiloes-imoveis",
+        "riscos-leiloes"
+      ],
+      "sources": [
+        [
+          "Ativar a CMD",
+          "https://www.gov.pt/servicos/ativar-a-chave-movel-digital"
+        ],
+        [
+          "Perguntas frequentes do e-leilões",
+          "https://www.e-leiloes.pt/faq"
+        ],
+        [
+          "Assinatura digital CMD",
+          "https://www.autenticacao.gov.pt/cmd-assinatura"
+        ]
+      ],
+      "keywords": [
+        "e leiloes registo",
+        "e-leilões login"
+      ],
+      "kind": "article",
+      "word_count": 1457
+    },
+    {
+      "slug": "riscos-leiloes",
+      "title": "Riscos dos leilões de imóveis: o que confirmar antes de licitar",
+      "description": "Direito vendido, ocupação, documentos, acesso e direitos de terceiros: organize os principais riscos de uma compra em leilão e as perguntas a fazer.",
+      "related": [
+        "leiloes-imoveis",
+        "terrenos-rusticos",
+        "custos-comprar-leilao",
+        "guia-e-leiloes"
+      ],
+      "sources": [
+        [
+          "Regras do sistema",
+          "https://diariodarepublica.pt/dr/detalhe/despacho/12624-2015-70935772"
+        ],
+        [
+          "FAQ e-leilões",
+          "https://www.e-leiloes.pt/faq"
+        ],
+        [
+          "Registos online — IRN",
+          "https://irn.justica.gov.pt/online"
+        ]
+      ],
+      "keywords": [
+        "riscos leiloes",
+        "comprar casa em leilão"
+      ],
+      "kind": "article",
+      "word_count": 773
+    },
+    {
+      "slug": "negociacao-particular",
+      "title": "Negociação particular no e-leilões: propostas e condições",
+      "description": "Compreenda a negociação particular no e-leilões, o canal de apresentação de propostas e o que esclarecer quando pondera um valor inferior à abertura.",
+      "related": [
+        "e-leiloes-como-funciona",
+        "riscos-leiloes",
+        "consultoria-leiloes",
+        "guia-e-leiloes"
+      ],
+      "sources": [
+        [
+          "Regras do e-leilões",
+          "https://diariodarepublica.pt/dr/detalhe/despacho/12624-2015-70935772"
+        ],
+        [
+          "Avisos da plataforma",
+          "https://www.e-leiloes.pt/regras"
+        ]
+      ],
+      "keywords": [
+        "negociação particular e leilões",
+        "e leiloes negociacao particular"
+      ],
+      "kind": "article",
+      "word_count": 784
+    },
+    {
+      "slug": "custos-comprar-leilao",
+      "title": "Custos de comprar em leilão: preço, impostos e orçamento",
+      "description": "Organize o custo total de uma compra em leilão: impostos, formalização, registo e despesas iniciais. Saiba como distinguir estimativas e valores confirmados.",
+      "related": [
+        "riscos-leiloes",
+        "negociacao-particular",
+        "guia-e-leiloes"
+      ],
+      "sources": [
+        [
+          "CIMT — artigo 12.º",
+          "https://info.portaldasfinancas.gov.pt/pt/informacao_fiscal/codigos_tributarios/cimt/Pages/cimt12.aspx"
+        ],
+        [
+          "CIMT — artigo 17.º",
+          "https://info.portaldasfinancas.gov.pt/pt/informacao_fiscal/codigos_tributarios/cimt/Pages/cimt17.aspx"
+        ]
+      ],
+      "keywords": [
+        "custos comprar leilao",
+        "impostos imoveis leilao"
+      ],
+      "kind": "article",
+      "word_count": 722
+    },
+    {
+      "slug": "e-leiloes-ou-financas",
+      "title": "e-leilões ou leilões das Finanças: onde procurar?",
+      "description": "Encontre os portais oficiais e perceba por que as vendas do e-leilões e das Finanças exigem procedimentos próprios. Organize a análise do anúncio.",
+      "related": [
+        "e-leiloes-como-funciona",
+        "leiloes-imoveis",
+        "leiloes-carros",
+        "guia-e-leiloes"
+      ],
+      "sources": [
+        [
+          "Vendas das Finanças",
+          "https://vendas.portaldasfinancas.gov.pt/"
+        ],
+        [
+          "e-leilões",
+          "https://www.e-leiloes.pt/"
+        ],
+        [
+          "Regulamentação da venda eletrónica em execução fiscal",
+          "https://info.portaldasfinancas.gov.pt/pt/informacao_fiscal/legislacao/diplomas_legislativos/Documents/Portaria_219_2011.pdf"
+        ]
+      ],
+      "keywords": [
+        "leiloes das finanças",
+        "leilao das finanças",
+        "leilões finanças"
+      ],
+      "kind": "article",
+      "word_count": 315
+    },
+    {
+      "slug": "leiloes-carros",
+      "title": "Leilões de carros em Portugal: preparação para particulares",
+      "description": "Veja onde procurar carros em leilão e o que confirmar sobre participação, documentos, inspeção, entrega, transporte e custo total antes da proposta.",
+      "related": [
+        "e-leiloes-ou-financas",
+        "e-leiloes-como-funciona",
+        "custos-comprar-leilao"
+      ],
+      "sources": [
+        [
+          "Registar automóvel — Justiça",
+          "https://justica.gov.pt/Servicos/Registar-automovel"
+        ],
+        [
+          "e-leilões",
+          "https://www.e-leiloes.pt/"
+        ],
+        [
+          "Vendas das Finanças",
+          "https://vendas.portaldasfinancas.gov.pt/"
+        ]
+      ],
+      "keywords": [
+        "leilão de carros",
+        "leilões de carros",
+        "leilões de carros para particulares"
+      ],
+      "kind": "article",
+      "word_count": 383
+    },
+    {
+      "slug": "guia-e-leiloes",
+      "title": "Guia e-leilões em PDF: primeiros passos e 5 anexos",
+      "description": "Leilões em Portugal: tudo o que precisa de saber para começar. Dez capítulos e cinco anexos. Compra única por €47 mais impostos aplicáveis. Veja a amostra.",
+      "related": [
+        "e-leiloes-como-funciona",
+        "riscos-leiloes",
+        "consultoria-leiloes"
+      ],
+      "sources": [
+        [
+          "Regras do e-leilões",
+          "https://diariodarepublica.pt/dr/detalhe/despacho/12624-2015-70935772"
+        ]
+      ],
+      "keywords": [
+        "guia e leiloes pdf",
+        "como comprar no e-leilões"
+      ],
+      "kind": "product",
+      "word_count": 455
+    },
+    {
+      "slug": "consultoria-leiloes",
+      "title": "Consultoria sobre leilões: peça uma análise do seu caso",
+      "description": "Peça informações sobre consultoria com Leonardo para organizar dúvidas, documentos e próximos passos de um bem em leilão. Âmbito e preço definidos por proposta.",
+      "related": [
+        "guia-e-leiloes",
+        "negociacao-particular",
+        "sobre"
+      ],
+      "sources": [],
+      "keywords": [
+        "consultoria leiloes portugal"
+      ],
+      "kind": "service",
+      "word_count": 304
+    },
+    {
+      "slug": "sobre",
+      "title": "Sobre o projeto de leilões da Baxhen e Leonardo",
+      "description": "Conheça o projeto independente da Baxhen sobre leilões em Portugal, a experiência de Leonardo e o método de separar documentos, hipóteses e etapas.",
+      "related": [
+        "guia-e-leiloes",
+        "consultoria-leiloes",
+        "contactos"
+      ],
+      "sources": [
+        [
+          "Formação IFBM/OSAE",
+          "https://ifbm.osae.pt/informacaocurso.aspx?id=33"
+        ]
+      ],
+      "keywords": [
+        "leiloes portugal baxhen"
+      ],
+      "kind": "about",
+      "word_count": 221
+    },
+    {
+      "slug": "contactos",
+      "title": "Contacto e apoio — Leilões em Portugal | Baxhen",
+      "description": "Contacte a Baxhen para dúvidas sobre o guia de leilões, apoio ao material digital ou pedidos de informações sobre consultoria com Leonardo.",
+      "related": [
+        "guia-e-leiloes",
+        "consultoria-leiloes",
+        "sobre"
+      ],
+      "sources": [],
+      "keywords": [
+        "contacto guia leiloes"
+      ],
+      "kind": "contact",
+      "word_count": 139
+    }
+  ],
+  "checkout": {
+    "provider": "Whop",
+    "product_id": null,
+    "plan_id": null,
+    "ready": false,
+    "reason": "New product setup and native delivery must be verified before charging."
+  },
+  "consulting": "Request proposal; no fixed public price or assumed session scope.",
+  "search_console": "Property access, sitemap submission and actual index/performance readback not yet performed.",
+  "reviewed_official_sources": [
+    "https://diariodarepublica.pt/dr/detalhe/despacho/12624-2015-70935772",
+    "https://info.portaldasfinancas.gov.pt/pt/informacao_fiscal/codigos_tributarios/cimt/Pages/cimt12.aspx",
+    "https://www.gov.pt/servicos/ativar-a-chave-movel-digital",
+    "https://irn.justica.gov.pt/online",
+    "https://www.dgterritorio.gov.pt/atividades/ordenamento/snit",
+    "https://justica.gov.pt/Servicos/Registar-automovel"
+  ]
+}

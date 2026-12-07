@@ -18,6 +18,7 @@ const PLATFORM_PATHS = [
   '/udemy-caption-kit',
   '/a-melhor-forma-de-crescer-na-vida',
   '/the-best-way-to-grow-in-life',
+  '/leiloes-portugal',
 ]
 
 /**
