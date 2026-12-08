@@ -413,7 +413,25 @@
     "verification": "Published customer view in owner account. Both downloads succeeded and hashes match approved local release exactly. Product gating restricted to the auction product. No independent buyer checkout or payment submitted."
   },
   "consulting": "Request proposal; no fixed public price or assumed session scope.",
-  "search_console": "Property access, sitemap submission and actual index/performance readback not yet performed.",
+  "search_console": {
+    "checked_on": "2026-12-08",
+    "property": "sc-domain:baxhen.com",
+    "sitemap": "https://www.baxhen.com/sitemap.xml",
+    "submission": "Sitemap enviado — success dialog observed.",
+    "hub_live_test": "O URL está disponível para o Google; É possível indexar a página; 1 valid breadcrumbs item.",
+    "index_requests": [
+      {
+        "url": "https://www.baxhen.com/leiloes-portugal",
+        "result": "Indexação solicitada — priority crawl queue confirmed."
+      },
+      {
+        "url": "https://www.baxhen.com/leiloes-portugal/guia-e-leiloes",
+        "result": "Indexação solicitada — priority crawl queue confirmed."
+      }
+    ],
+    "actual_index_status": "Both new URLs not indexed at inspection time; requests are not indexing or ranking evidence.",
+    "traffic_rank_or_conversion_evidence": null
+  },
   "reviewed_official_sources": [
     "https://diariodarepublica.pt/dr/detalhe/despacho/12624-2015-70935772",
     "https://info.portaldasfinancas.gov.pt/pt/informacao_fiscal/codigos_tributarios/cimt/Pages/cimt12.aspx",
@@ -421,5 +439,21 @@
     "https://irn.justica.gov.pt/online",
     "https://www.dgterritorio.gov.pt/atividades/ordenamento/snit",
     "https://justica.gov.pt/Servicos/Registar-automovel"
-  ]
+  ],
+  "live_readback": {
+    "checked_on": "2026-12-08",
+    "pages": 14,
+    "all_have_unique_title_and_canonical": true,
+    "all_have_one_h1": true,
+    "language": "pt-PT",
+    "buy_button": "Clicked actual live Comprar o guia · €47 link. Redirect reached plan_LupI697MisXbi.",
+    "checkout_title": "Leilões em Portugal: tudo o que precisa de saber para começar",
+    "checkout_portugal": {
+      "subtotal": 47,
+      "tax": 10.81,
+      "total": 57.81
+    },
+    "billing": "One-time payment read back. No Join or Pay action submitted.",
+    "delivery_scope": "Published customer view in owner account. Both downloads succeeded and hashes match approved local release exactly. Product gating restricted to the auction product. No independent buyer checkout or payment submitted."
+  }
 }
