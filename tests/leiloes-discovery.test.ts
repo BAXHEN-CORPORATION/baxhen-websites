@@ -53,3 +53,14 @@ test('accepts only the bounded event schema and logs no extra request fields', a
     assert.equal(logs.length, 1)
   } finally { console.info = original }
 })
+
+test('English edition accepts its canonical routes and rejects invented variants', async () => {
+  const original = console.info
+  console.info = () => {}
+  try {
+    for (const path of ['/auctions-portugal', '/auctions-portugal/e-leiloes-guide', '/auctions-portugal/property-auctions']) {
+      assert.equal((await recordEvent(request({ action: 'page_view', path, source: 'chatgpt' }))).status, 204)
+    }
+    assert.equal((await recordEvent(request({ action: 'page_view', path: '/auctions-portugal/guia-e-leiloes', source: 'chatgpt' }))).status, 400)
+  } finally { console.info = original }
+})

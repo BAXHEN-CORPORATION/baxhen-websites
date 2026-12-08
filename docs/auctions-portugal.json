@@ -1,0 +1,559 @@
+{
+  "project": "Baxhen · Auctions in Portugal",
+  "language": "en",
+  "price_eur": 47,
+  "tax_included": false,
+  "public_url": "https://www.baxhen.com/auctions-portugal",
+  "published_on": "2026-12-08",
+  "source_product_id": "PROD-20261207-cddee6f2",
+  "product_id": "PROD-20261208-182121e0",
+  "translation_scope": "All ten chapters, five worksheets and fourteen website pages. Portuguese legal context retained. No English keyword volume inferred from Portuguese CSV.",
+  "pages": [
+    {
+      "slug": "",
+      "title": "Auctions in Portugal: how to start and what to check",
+      "description": "Learn to search e-leilões, assess property and land, and organise risks and costs. An independent guide with real examples and official Portuguese sources.",
+      "related": [
+        "how-e-leiloes-works",
+        "property-auctions",
+        "rural-land-auctions",
+        "car-auctions",
+        "e-leiloes-vs-tax-auctions",
+        "e-leiloes-guide"
+      ],
+      "sources": [
+        [
+          "e-leilões rules",
+          "https://diariodarepublica.pt/dr/detalhe/despacho/12624-2015-70935772"
+        ],
+        [
+          "Official e-leilões portal",
+          "https://www.e-leiloes.pt/"
+        ],
+        [
+          "Tax-authority sales",
+          "https://vendas.portaldasfinancas.gov.pt/"
+        ]
+      ],
+      "answer": "To start buying at auction in Portugal, choose a listing on an official portal, identify the asset or right being sold and read the conditions. Before offering, check documents, occupancy, access, expenses and deadlines. Set a limit that includes the price and the other costs.",
+      "faqs": [
+        [
+          "How do I start buying property at auction in Portugal?",
+          "Choose a listing and save its reference, sale method and responsible person. Confirm whether the whole property or another right is being sold. Gather the documents, clarify questions and calculate the total cost before deciding on an offer. See [property preparation](/auctions-portugal/property-auctions)."
+        ],
+        [
+          "Where can I find auction listings in Portugal?",
+          "Start with [e-leilões](https://www.e-leiloes.pt/) and [tax-authority sales](https://vendas.portaldasfinancas.gov.pt/). They are separate channels: check the rules on the portal carrying the listing. See the [comparison](/auctions-portugal/e-leiloes-vs-tax-auctions)."
+        ]
+      ],
+      "kind": "hub",
+      "source_chapters": [
+        1,
+        2,
+        4,
+        5,
+        6
+      ],
+      "word_count": 417
+    },
+    {
+      "slug": "how-e-leiloes-works",
+      "title": "How e-leilões works: values, bidding and stages",
+      "description": "Understand base, opening and minimum values and conditional bids on e-leilões. Find official listings and learn what follows a bid.",
+      "related": [
+        "e-leiloes-registration",
+        "private-negotiation",
+        "auction-risks",
+        "auction-purchase-costs"
+      ],
+      "sources": [
+        [
+          "System rules",
+          "https://diariodarepublica.pt/dr/detalhe/despacho/12624-2015-70935772"
+        ],
+        [
+          "Official portal",
+          "https://www.e-leiloes.pt/"
+        ]
+      ],
+      "answer": "Read the full e-leilões listing to identify the asset, sale method, values, dates and responsible person. Submit electronic-auction bids through the platform. For private negotiation, confirm the submission channel and conditions. Closing, acceptance and acquisition are separate stages.",
+      "faqs": [
+        [
+          "Is the opening value the price I will pay?",
+          "No. It is a reference for starting participation, according to the sale method. The listing may also show base and minimum values. Understand each value and the acceptance conditions before offering."
+        ],
+        [
+          "Does the highest bid mean I own the property?",
+          "The highest bid alone does not establish a transfer. Follow the decision, payment conditions, formalisation and registration. Third-party rights or developments in the process may affect the outcome."
+        ]
+      ],
+      "kind": "article",
+      "source_chapters": [
+        2,
+        8,
+        9
+      ],
+      "word_count": 774
+    },
+    {
+      "slug": "property-auctions",
+      "title": "Property auctions in Portugal: what is being sold?",
+      "description": "Find property auction listings and distinguish whole ownership, shares and other rights. Check documents, areas and questions before offering.",
+      "related": [
+        "rural-land-auctions",
+        "auction-risks",
+        "auction-purchase-costs",
+        "e-leiloes-guide"
+      ],
+      "sources": [
+        [
+          "e-leilões rules",
+          "https://diariodarepublica.pt/dr/detalhe/despacho/12624-2015-70935772"
+        ],
+        [
+          "Online registries — IRN",
+          "https://irn.justica.gov.pt/online"
+        ]
+      ],
+      "answer": "Start a property auction analysis by confirming the right being sold. Compare the listing with land-registry and tax records. Investigate occupancy, visits, handover, physical condition and total costs. Photographs and price do not replace these checks.",
+      "faqs": [
+        [
+          "Does a half share mean half the house is mine to use?",
+          "A share in common ownership does not automatically allocate an exclusive physical area. Clarify what you can acquire and whether it serves your intended use before comparing it with an entire house."
+        ],
+        [
+          "Can I assume the house will be delivered empty?",
+          "Confirm occupancy and handover conditions in the process. If the listing or documents are unclear, ask the sale manager and keep the question unresolved until you have a supported answer."
+        ]
+      ],
+      "kind": "article",
+      "source_chapters": [
+        4,
+        5
+      ],
+      "word_count": 866
+    },
+    {
+      "slug": "rural-land-auctions",
+      "title": "Rural land at auction: location, access and use",
+      "description": "Check the right, location, boundaries, access, planning and costs of rural land in Portugal. Identify questions that can change your buying decision.",
+      "related": [
+        "property-auctions",
+        "auction-risks",
+        "auction-purchase-costs",
+        "e-leiloes-guide"
+      ],
+      "sources": [
+        [
+          "Territorial information — DGT",
+          "https://www.dgterritorio.gov.pt/atividades/ordenamento/snit"
+        ],
+        [
+          "Online registries — IRN",
+          "https://irn.justica.gov.pt/online"
+        ]
+      ],
+      "answer": "For rural land at auction, confirm location, boundaries, access and the right being sold. Compare your intended use with territorial and municipal information. Rural classification or the presence of a ruin does not alone establish that you can build a home.",
+      "faqs": [
+        [
+          "Can I build a house on rural land with a ruin?",
+          "The ruin does not resolve that question. Identify the property, gather documents and describe the intended work to the council. A formal procedure and technical advice may be needed."
+        ],
+        [
+          "Does a track on the map confirm access?",
+          "A line on a map does not establish the entrance, exact location or right of way. Ask for the plan and access to be marked and compare them with documents and information on site."
+        ]
+      ],
+      "kind": "article",
+      "source_chapters": [
+        4,
+        5
+      ],
+      "word_count": 763
+    },
+    {
+      "slug": "e-leiloes-registration",
+      "title": "e-leilões registration: account, CMD and preparation",
+      "description": "Prepare your e-leilões account and distinguish CMD authentication from digital signing. Check official identification routes and organise your documents.",
+      "related": [
+        "how-e-leiloes-works",
+        "property-auctions",
+        "auction-risks"
+      ],
+      "sources": [
+        [
+          "Activate CMD",
+          "https://www.gov.pt/servicos/ativar-a-chave-movel-digital"
+        ],
+        [
+          "e-leilões FAQ",
+          "https://www.e-leiloes.pt/faq"
+        ],
+        [
+          "CMD digital signature",
+          "https://www.autenticacao.gov.pt/cmd-assinatura"
+        ]
+      ],
+      "answer": "Prepare registration on the official e-leilões website and check its accepted identification routes. Confirm the requested details, requirements and actual account activation. Chave Móvel Digital authentication and digital signing are distinct functions.",
+      "faqs": [
+        [
+          "Does having CMD mean my e-leilões account is active?",
+          "CMD supports identification through the available route. You still need to check the required details and account status on e-leilões. Do not rely on an unconfirmed account immediately before a sale."
+        ],
+        [
+          "Can I bid just to test my account?",
+          "Do not use a real bid as a test. Submitted offers may create commitments. Resolve access problems with official support before the sale."
+        ]
+      ],
+      "kind": "article",
+      "source_chapters": [
+        3,
+        8
+      ],
+      "word_count": 1359
+    },
+    {
+      "slug": "auction-risks",
+      "title": "Property auction risks: what to check before bidding",
+      "description": "Organise questions about the right, occupancy, documents, access and third-party rights before buying property at auction in Portugal.",
+      "related": [
+        "property-auctions",
+        "rural-land-auctions",
+        "auction-purchase-costs",
+        "e-leiloes-guide"
+      ],
+      "sources": [
+        [
+          "System rules",
+          "https://diariodarepublica.pt/dr/detalhe/despacho/12624-2015-70935772"
+        ],
+        [
+          "e-leilões FAQ",
+          "https://www.e-leiloes.pt/faq"
+        ],
+        [
+          "Online registries — IRN",
+          "https://irn.justica.gov.pt/online"
+        ]
+      ],
+      "answer": "Property auction risks include buying a different right from the one expected, unknown occupancy or condition, and underestimated costs or deadlines. Record each question, required source and contact. A low price does not automatically compensate for an unresolved essential condition.",
+      "faqs": [
+        [
+          "Is buying a house at auction always cheaper?",
+          "There is no guarantee. The advertised amount may concern a partial right or an asset with specific conditions. Compare the right and total cost with appropriate alternatives. A difference from the base value is not the same as a discount from market value."
+        ],
+        [
+          "When should I pass on an auction?",
+          "It may make sense if you do not understand the right, intended use remains uncertain, or you cannot meet the budget and deadlines. A nearby closing date does not confirm missing information."
+        ]
+      ],
+      "kind": "article",
+      "source_chapters": [
+        4,
+        5,
+        6,
+        8
+      ],
+      "word_count": 810
+    },
+    {
+      "slug": "private-negotiation",
+      "title": "Private negotiation on e-leilões: offers and conditions",
+      "description": "Understand negociação particular, how to submit offers and what to clarify before considering an offer below the opening value.",
+      "related": [
+        "how-e-leiloes-works",
+        "auction-risks",
+        "auction-consulting",
+        "e-leiloes-guide"
+      ],
+      "sources": [
+        [
+          "e-leilões rules",
+          "https://diariodarepublica.pt/dr/detalhe/despacho/12624-2015-70935772"
+        ],
+        [
+          "Platform notices",
+          "https://www.e-leiloes.pt/regras"
+        ]
+      ],
+      "answer": "For private negotiation, confirm with the sale manager how to submit an offer, who considers it and what conditions apply. The listing may not display every offer received directly by the manager. Receipt is different from acceptance and transfer.",
+      "faqs": [
+        [
+          "Can I offer below the opening value in private negotiation?",
+          "Confirm the possibility and submission channel for that process. The guide reports one accepted offer below opening, but that result establishes no acceptance rule for other listings."
+        ],
+        [
+          "Does an accepted offer mean the purchase is complete?",
+          "No. Keep the communication with the price and conditions, then follow the next stages. Payments, third-party rights, formalisation and registration need separate confirmation."
+        ]
+      ],
+      "kind": "article",
+      "source_chapters": [
+        8,
+        9
+      ],
+      "word_count": 770
+    },
+    {
+      "slug": "auction-purchase-costs",
+      "title": "Auction purchase costs: price, taxes and your budget",
+      "description": "Organise the total cost of buying at auction in Portugal: taxes, formalisation, registration and initial expenses. Separate estimates from confirmed amounts.",
+      "related": [
+        "auction-risks",
+        "private-negotiation",
+        "e-leiloes-guide"
+      ],
+      "sources": [
+        [
+          "CIMT — article 12",
+          "https://info.portaldasfinancas.gov.pt/pt/informacao_fiscal/codigos_tributarios/cimt/Pages/cimt12.aspx"
+        ],
+        [
+          "CIMT — article 17",
+          "https://info.portaldasfinancas.gov.pt/pt/informacao_fiscal/codigos_tributarios/cimt/Pages/cimt17.aspx"
+        ]
+      ],
+      "answer": "The cost of buying at auction includes the accepted price and applicable taxes, formalisation, registration and other expenses. Separate confirmed amounts, estimates and a reserve. If a deposit is credited towards the price, deduct it from the balance to avoid counting it twice.",
+      "faqs": [
+        [
+          "What expenses should I allow for beyond my offer?",
+          "Prepare separate lines for taxes, formalisation, registration, stated charges, initial asset expenses and a reserve. Confirm what applies, who charges it and when. [Articles 12](https://info.portaldasfinancas.gov.pt/pt/informacao_fiscal/codigos_tributarios/cimt/Pages/cimt12.aspx) and [17 of the CIMT](https://info.portaldasfinancas.gov.pt/pt/informacao_fiscal/codigos_tributarios/cimt/Pages/cimt17.aspx) address taxable value and rates; your calculation depends on the case."
+        ],
+        [
+          "Is a deposit added to the price or deducted?",
+          "If confirmed as part-payment, it is deducted from the balance. In a fictional example, a €6,000 price with €600 already credited leaves €5,400. Separate charges must not be confused with that balance."
+        ]
+      ],
+      "kind": "article",
+      "source_chapters": [
+        6,
+        9
+      ],
+      "word_count": 860
+    },
+    {
+      "slug": "e-leiloes-vs-tax-auctions",
+      "title": "e-leilões or Portuguese tax auctions: where to search?",
+      "description": "Find the official portals and understand why e-leilões and Finanças sales have their own procedures, requirements and conditions.",
+      "related": [
+        "how-e-leiloes-works",
+        "property-auctions",
+        "car-auctions",
+        "e-leiloes-guide"
+      ],
+      "sources": [
+        [
+          "Tax-authority sales",
+          "https://vendas.portaldasfinancas.gov.pt/"
+        ],
+        [
+          "Official e-leilões portal",
+          "https://www.e-leiloes.pt/"
+        ]
+      ],
+      "answer": "e-leilões and Finanças sales are separate channels. Identify where the listing appears and check that service for the sale method, requirements, deadlines and responsible person. Do not automatically apply account, offer or payment instructions from one portal to the other.",
+      "faqs": [
+        [
+          "Is e-leilões the same as Finanças auctions?",
+          "No. Consult [e-leilões](https://www.e-leiloes.pt/) for its listings and the [Finanças portal](https://vendas.portaldasfinancas.gov.pt/) for tax sales published there. Read the rules for each listing."
+        ],
+        [
+          "Does the Baxhen guide cover every Finanças procedure?",
+          "The guide focuses on e-leilões preparation and property analysis, especially land. This comparison identifies the channel; it does not replace tax-sale instructions."
+        ]
+      ],
+      "kind": "article",
+      "source_chapters": [
+        2
+      ],
+      "word_count": 317
+    },
+    {
+      "slug": "car-auctions",
+      "title": "Car auctions in Portugal: documents and first checks",
+      "description": "Learn what to check before a car auction in Portugal: buyer eligibility, vehicle documents, inspection, handover, transport and costs.",
+      "related": [
+        "e-leiloes-vs-tax-auctions",
+        "how-e-leiloes-works",
+        "auction-purchase-costs"
+      ],
+      "sources": [
+        [
+          "Vehicle registration — Justiça",
+          "https://justica.gov.pt/Servicos/Registar-automovel"
+        ],
+        [
+          "e-leilões",
+          "https://www.e-leiloes.pt/"
+        ],
+        [
+          "Tax-authority sales",
+          "https://vendas.portaldasfinancas.gov.pt/"
+        ]
+      ],
+      "answer": "Before a car auction, confirm private-buyer eligibility, the vehicle and right being sold, and available inspection. Read documents, handover conditions and charges. Budget for transport and necessary work before driving.",
+      "faqs": [
+        [
+          "Can any private individual join a car auction?",
+          "It depends on the organiser and sale. Confirm eligibility, identification and submission requirements before preparing to participate."
+        ],
+        [
+          "Does a photograph show that a car is road-ready?",
+          "It does not confirm mechanical condition, documents, handover or transport costs. Seek appropriate inspection and technical advice. The Baxhen guide concentrates its practical experience on property and does not provide a mechanical diagnosis."
+        ]
+      ],
+      "kind": "article",
+      "source_chapters": [
+        2,
+        4,
+        5,
+        6
+      ],
+      "word_count": 289
+    },
+    {
+      "slug": "e-leiloes-guide",
+      "title": "e-leilões PDF guide in English: first steps and 5 worksheets",
+      "description": "Auctions in Portugal: everything you need to get started. Ten chapters and five worksheets. €47 one-time plus applicable tax. Read the free sample.",
+      "related": [
+        "how-e-leiloes-works",
+        "auction-risks",
+        "auction-consulting"
+      ],
+      "sources": [
+        [
+          "e-leilões rules",
+          "https://diariodarepublica.pt/dr/detalhe/despacho/12624-2015-70935772"
+        ]
+      ],
+      "answer": "Auctions in Portugal contains ten chapters and five worksheets to organise a first listing analysis. The €47 one-time purchase plus applicable tax includes a complete 75-page PDF and a separate 23-page PDF repeating the worksheets for printing. Individual consulting is separate.",
+      "faqs": [
+        [
+          "Is this suitable if I have never joined an auction?",
+          "It is organised for beginners: reading listings, gathering documents, requesting information, budgeting and following the offer stages. Use a listing of interest alongside the guide."
+        ],
+        [
+          "How will I receive the guide and worksheets?",
+          "After completing checkout, both PDFs are available in your Whop account. The worksheets are already included at the end of the guide; the second PDF repeats them for easier printing. These are not 98 pages of different content."
+        ],
+        [
+          "Do the €47 include taxes and consulting?",
+          "€47 is the one-time price before applicable tax, shown at checkout. The offer includes the digital material. Individual consulting is not included."
+        ]
+      ],
+      "kind": "product",
+      "source_chapters": [
+        1,
+        10
+      ],
+      "word_count": 584
+    },
+    {
+      "slug": "auction-consulting",
+      "title": "Auction consulting: request an analysis of your case",
+      "description": "Ask Leonardo about organising questions, documents and next steps for an auction asset. Scope, availability and price are defined in a separate proposal.",
+      "related": [
+        "e-leiloes-guide",
+        "private-negotiation",
+        "about"
+      ],
+      "sources": [],
+      "answer": "For an individual analysis enquiry, send the listing reference, objective, sale stage and priority questions. The initial contact allows the request to be assessed and a scope proposed. The €47 guide does not include individual consulting.",
+      "faqs": [],
+      "kind": "service",
+      "source_chapters": [
+        10
+      ],
+      "word_count": 291
+    },
+    {
+      "slug": "about",
+      "title": "About Baxhen, Leonardo and the Portugal auction project",
+      "description": "Learn about Baxhen’s independent auction guidance, Leonardo’s experience and how the project separates documents, examples and transaction stages.",
+      "related": [
+        "e-leiloes-guide",
+        "auction-consulting",
+        "contact"
+      ],
+      "sources": [
+        [
+          "IFBM/OSAE training",
+          "https://ifbm.osae.pt/informacaocurso.aspx?id=33"
+        ]
+      ],
+      "answer": "Baxhen publishes this independent project with Leonardo’s explanations, official sources and identified personal cases. Fictional examples, the author’s accounts and documents with outstanding checks are distinguished. The project does not represent e-leilões, OSAE, IFBM or the Tax and Customs Authority.",
+      "faqs": [],
+      "kind": "about",
+      "source_chapters": [
+        8,
+        9,
+        10
+      ],
+      "word_count": 472
+    },
+    {
+      "slug": "contact",
+      "title": "Contact and support — Auctions in Portugal",
+      "description": "Contact Baxhen about the English auction guide, digital-file support or an individual consulting enquiry with Leonardo.",
+      "related": [
+        "e-leiloes-guide",
+        "auction-consulting",
+        "about"
+      ],
+      "sources": [],
+      "answer": "Contact Baxhen on WhatsApp +351 932 529 986 for guide support or consulting enquiries. Identify the page, edition or listing reference. Questions about a sale’s status and conditions belong with the responsible person named in the listing.",
+      "faqs": [],
+      "kind": "contact",
+      "source_chapters": [
+        7,
+        10
+      ],
+      "word_count": 151
+    }
+  ],
+  "checkout": {
+    "ready": true,
+    "whop_product_id": "prod_9qzb3lGqf5A45",
+    "whop_plan_id": "plan_2GSWa3YQC5jXu",
+    "experience_id": "exp_uP8z3PyJhZ1Q9H",
+    "checkout_url": "https://whop.com/checkout/plan_2GSWa3YQC5jXu",
+    "native_files": [
+      {
+        "name": "auctions-in-portugal.pdf",
+        "pages": 75,
+        "bytes": 285742,
+        "sha256": "8cecd52d80ee97db2a893d4a4814eb40141703089ba6117f70a7e1d7452acbaf",
+        "native_file_id": "90bc7f2dd5f444eba91952735d6c6ec2"
+      },
+      {
+        "name": "auction-worksheets.pdf",
+        "pages": 23,
+        "bytes": 133571,
+        "sha256": "a88a49e54de27eaf07b3bba369f13c3f1f3050821efcf41220e8b74b5091366b",
+        "native_file_id": "f5fef11a4a664e63bacd73ebc0546ed2"
+      }
+    ],
+    "listing_url": "https://whop.com/baxhen-project/auctions-in-portugal-everything-you-need-to-get-started/",
+    "delivery_url": "https://whop.com/baxhen-project/exp_uP8z3PyJhZ1Q9H/app/",
+    "price_eur": 47,
+    "tax_included": false,
+    "payment_type": "one_time",
+    "verified_on": "2026-12-08",
+    "checkout_portugal_preview": {
+      "base": 47,
+      "tax": 10.81,
+      "total": 57.81,
+      "tax_rate_percent": 23
+    },
+    "verification": "Both published native English PDFs downloaded from Content app; exact SHA256 matches to final originals. English-product-gated app only; product preview displays both files. Global and plan-specific after-checkout redirects read back to English app. Visible product and public direct checkout with correct English title, one-time EUR47 plus tax verified. No charge incurred; independent new-buyer checkout completion not performed."
+  },
+  "short_answers": 14,
+  "visible_faqs": 23,
+  "question_basis": "Editorial translations of existing questions, not customer evidence.",
+  "events": {
+    "endpoint": "/auctions-portugal/events",
+    "sink": "Existing hosting runtime logs",
+    "scope": "Bounded event counts only, no visitor IDs, DNT/GPC respected. No purchase/unique-user claim."
+  },
+  "delivery_scope": "Both published native English PDFs downloaded from Content app; exact SHA256 matches to final originals. English-product-gated app only; product preview displays both files. Global and plan-specific after-checkout redirects read back to English app. Visible product and public direct checkout with correct English title, one-time EUR47 plus tax verified. No charge incurred; independent new-buyer checkout completion not performed."
+}

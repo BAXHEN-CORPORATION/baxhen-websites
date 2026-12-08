@@ -19,6 +19,7 @@ const PLATFORM_PATHS = [
   '/a-melhor-forma-de-crescer-na-vida',
   '/the-best-way-to-grow-in-life',
   '/leiloes-portugal',
+  '/auctions-portugal',
 ]
 
 /**
