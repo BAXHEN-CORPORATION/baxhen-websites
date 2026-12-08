@@ -1,0 +1,18 @@
+{
+  "product_id": "PROD-20261207-cddee6f2",
+  "whop_product_id": "prod_kEevSHhbbVlCO",
+  "whop_plan_id": "plan_LupI697MisXbi",
+  "checkout_url": "https://whop.com/checkout/plan_LupI697MisXbi",
+  "experience_id": "exp_v5ofuCSC3bdGOw",
+  "content_url": "https://whop.com/baxhen-project/exp_v5ofuCSC3bdGOw/app/",
+  "ready": true,
+  "price_eur": 47,
+  "billing": "one_time",
+  "tax": "additional_applicable_tax",
+  "checkout_preview_portugal": { "subtotal": 47, "tax": 10.81, "total": 57.81 },
+  "native_files": [
+    { "file": "guia-pratico-e-leiloes-portugal.pdf", "file_id": "05beaf43febd4038a10eb38fdd91ccb2", "sha256": "4ffb2539795d3f369cac9aa6f20294a8e2e4682c0b4b71b6f4c2a233d3243dd4", "bytes": 303211 },
+    { "file": "anexos-de-trabalho-e-leiloes.pdf", "file_id": "5f917b33eea2407d99858994ed0930ae", "sha256": "0a3efd09f1483c8bf8443f7c6d66a5a2e03bcafc2250594d09a5564017a0d767", "bytes": 139961 }
+  ],
+  "verification": "Published customer view in owner account. Both downloads succeeded and hashes match approved local release exactly. Product gating restricted to the auction product. No independent buyer checkout or payment submitted."
+}
