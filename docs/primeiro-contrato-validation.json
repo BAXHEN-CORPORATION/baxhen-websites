@@ -1,0 +1,73 @@
+{
+  "pages": [
+    {
+      "url": "https://www.baxhen.com/primeiro-contrato",
+      "indexable": true,
+      "words": 783
+    },
+    {
+      "url": "https://www.baxhen.com/primeiro-contrato/curriculo",
+      "indexable": true,
+      "words": 1021
+    },
+    {
+      "url": "https://www.baxhen.com/primeiro-contrato/curriculo-simples",
+      "indexable": true,
+      "words": 688
+    },
+    {
+      "url": "https://www.baxhen.com/primeiro-contrato/exemplos-de-curriculo",
+      "indexable": true,
+      "words": 774
+    },
+    {
+      "url": "https://www.baxhen.com/primeiro-contrato/curriculo-sem-experiencia",
+      "indexable": true,
+      "words": 762
+    },
+    {
+      "url": "https://www.baxhen.com/primeiro-contrato/curriculo-para-estagio",
+      "indexable": true,
+      "words": 753
+    },
+    {
+      "url": "https://www.baxhen.com/primeiro-contrato/curriculo-online-gratis",
+      "indexable": true,
+      "words": 572
+    },
+    {
+      "url": "https://www.baxhen.com/primeiro-contrato/curriculo-europass",
+      "indexable": true,
+      "words": 635
+    },
+    {
+      "url": "https://www.baxhen.com/primeiro-contrato/diario-de-estagio",
+      "indexable": true,
+      "words": 742
+    },
+    {
+      "url": "https://www.baxhen.com/primeiro-contrato/revisao-curriculo",
+      "indexable": true,
+      "words": 368
+    },
+    {
+      "url": "https://www.baxhen.com/primeiro-contrato/app-diario-profissional",
+      "indexable": true,
+      "words": 446
+    },
+    {
+      "url": "https://www.baxhen.com/primeiro-contrato/privacidade",
+      "indexable": false,
+      "words": 687
+    },
+    {
+      "url": "https://www.baxhen.com/primeiro-contrato/sobre",
+      "indexable": true,
+      "words": 326
+    }
+  ],
+  "internal_links_checked": 335,
+  "sitemap_urls": 12,
+  "assets_verified": 8,
+  "http_base": "http://127.0.0.1:3005"
+}

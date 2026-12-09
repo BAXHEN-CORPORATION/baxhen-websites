@@ -51,6 +51,10 @@ const nextConfig: NextConfig = {
   redirects,
   async rewrites() {
     return [
+      ...['', 'curriculo', 'curriculo-simples', 'exemplos-de-curriculo', 'curriculo-sem-experiencia', 'curriculo-para-estagio', 'curriculo-online-gratis', 'curriculo-europass', 'diario-de-estagio', 'revisao-curriculo', 'app-diario-profissional', 'privacidade', 'sobre'].map((slug) => ({
+        source: `/primeiro-contrato${slug ? `/${slug}` : ''}`,
+        destination: `/primeiro-contrato${slug ? `/${slug}` : ''}/index.html`,
+      })),
       ...["", "how-e-leiloes-works", "property-auctions", "rural-land-auctions", "e-leiloes-registration", "auction-risks", "private-negotiation", "auction-purchase-costs", "e-leiloes-vs-tax-auctions", "car-auctions", "e-leiloes-guide", "auction-consulting", "about", "contact"].map((slug) => ({
         source: `/auctions-portugal${slug ? `/${slug}` : ''}`,
         destination: `/auctions-portugal${slug ? `/${slug}` : ''}/index.html`,
@@ -77,6 +81,14 @@ const nextConfig: NextConfig = {
   },
   async headers() {
     return [
+      {
+        source: '/primeiro-contrato/:path*',
+        headers: [
+          { key: 'X-Content-Type-Options', value: 'nosniff' },
+          { key: 'Referrer-Policy', value: 'no-referrer' },
+          { key: 'X-Frame-Options', value: 'DENY' },
+        ],
+      },
       {
         source: '/auctions-portugal/:path*',
         headers: [

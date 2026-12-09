@@ -1,0 +1,92 @@
+{
+  "project": "Baxhen · Primeiro Contrato",
+  "public_url": "https://www.baxhen.com/primeiro-contrato",
+  "pages": [
+    {
+      "slug": "",
+      "url": "https://www.baxhen.com/primeiro-contrato",
+      "title": "Primeiro Contrato — currículos para estudantes em Portugal",
+      "indexable": true
+    },
+    {
+      "slug": "curriculo",
+      "url": "https://www.baxhen.com/primeiro-contrato/curriculo",
+      "title": "Como fazer um currículo | Primeiro Contrato",
+      "indexable": true
+    },
+    {
+      "slug": "curriculo-simples",
+      "url": "https://www.baxhen.com/primeiro-contrato/curriculo-simples",
+      "title": "Currículo simples em Word e PDF | Primeiro Contrato",
+      "indexable": true
+    },
+    {
+      "slug": "exemplos-de-curriculo",
+      "url": "https://www.baxhen.com/primeiro-contrato/exemplos-de-curriculo",
+      "title": "Exemplos de currículo para estudantes | Primeiro Contrato",
+      "indexable": true
+    },
+    {
+      "slug": "curriculo-sem-experiencia",
+      "url": "https://www.baxhen.com/primeiro-contrato/curriculo-sem-experiencia",
+      "title": "Currículo sem experiência | Primeiro Contrato",
+      "indexable": true
+    },
+    {
+      "slug": "curriculo-para-estagio",
+      "url": "https://www.baxhen.com/primeiro-contrato/curriculo-para-estagio",
+      "title": "Currículo para estágio | Primeiro Contrato",
+      "indexable": true
+    },
+    {
+      "slug": "curriculo-online-gratis",
+      "url": "https://www.baxhen.com/primeiro-contrato/curriculo-online-gratis",
+      "title": "Currículo online grátis | Primeiro Contrato",
+      "indexable": true
+    },
+    {
+      "slug": "curriculo-europass",
+      "url": "https://www.baxhen.com/primeiro-contrato/curriculo-europass",
+      "title": "Currículo Europass | Primeiro Contrato",
+      "indexable": true
+    },
+    {
+      "slug": "diario-de-estagio",
+      "url": "https://www.baxhen.com/primeiro-contrato/diario-de-estagio",
+      "title": "Diário de evidências do estágio | Primeiro Contrato",
+      "indexable": true
+    },
+    {
+      "slug": "revisao-curriculo",
+      "url": "https://www.baxhen.com/primeiro-contrato/revisao-curriculo",
+      "title": "Revisão de currículo por e-mail — lista de espera | Primeiro Contrato",
+      "indexable": true
+    },
+    {
+      "slug": "app-diario-profissional",
+      "url": "https://www.baxhen.com/primeiro-contrato/app-diario-profissional",
+      "title": "Diário profissional por voz — interesse na futura app | Primeiro Contrato",
+      "indexable": true
+    },
+    {
+      "slug": "privacidade",
+      "url": "https://www.baxhen.com/primeiro-contrato/privacidade",
+      "title": "Privacidade e gestão das listas de espera | Primeiro Contrato",
+      "indexable": false
+    },
+    {
+      "slug": "sobre",
+      "url": "https://www.baxhen.com/primeiro-contrato/sobre",
+      "title": "Sobre o projeto e contactos | Primeiro Contrato",
+      "indexable": true
+    }
+  ],
+  "source": "Reviewed Primeiro Contrato prototype; original fictional examples and free downloads preserved",
+  "keyword_scope": "Volumes from the supplied CSV were not re-measured for Portugal",
+  "storage": "Existing private Payload PostgreSQL KV namespace primeiro-contrato:v1:",
+  "contact": "baxhentech@gmail.com",
+  "whop": [
+    "https://whop.com/baxhen-project/kit-cv-estudantes-portugal-gratuito",
+    "https://whop.com/baxhen-project/diario-evidencias-estagio-gratuito"
+  ]
+}

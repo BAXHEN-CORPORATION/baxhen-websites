@@ -1,0 +1,6 @@
+{
+  "extends": "../tsconfig.json",
+  "compilerOptions": { "allowImportingTsExtensions": true, "incremental": false },
+  "include": ["./primeiro-contrato-env.d.ts", "../src/environment.d.ts", "../src/features/primeiro-contrato/**/*.ts", "../src/app/(baxhen)/primeiro-contrato/**/*.ts", "./primeiro-contrato.test.ts"],
+  "exclude": ["../node_modules", "../.next"]
+}
